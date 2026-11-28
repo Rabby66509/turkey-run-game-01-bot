@@ -1,3 +1,7 @@
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Rabby66509/turkey-run-game-01-bot/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Rabby66509/turkey-run-game-01-bot/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 # Turkey Run — Escape the Thanksgiving Table
 
 A turkey escapes becoming Thanksgiving dinner. Run 1000m from the
@@ -28,5 +32,5 @@ that get faster and denser. The best score is kept in your browser.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Made for make.fun's turkey-run-game-01 bounty. All art and sound are
+Made for make.fun's turkey-run-game-01 bounty: https://make.fun/bounty/turkey-run-game-01. All art and sound are
 original, drawn and synthesised in code.
